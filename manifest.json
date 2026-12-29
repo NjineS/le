@@ -2,7 +2,7 @@
   "latestApkVersionCode": 1,
   "latestApkUrl": "",
   "studentPasscode": "4829",
-  "updatedAt": "2026-12-29T14:13:00Z",
+  "updatedAt": "2026-12-29T14:15:50Z",
   "papers": [
     {
       "paperId": "day_001",
@@ -10,7 +10,7 @@
       "order": 1,
       "title": "Cosmetology & Hygiene",
       "questionCount": 50,
-      "archiveUrl": "https://github.com{REPO}/releases/download/day_001/day_001.zip",
+      "archiveUrl": "https://github.comNjineS/le/releases/download/day_001/day_001.zip",
       "archiveSizeMb": 32.3
     }
   ]
